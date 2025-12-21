@@ -1,5 +1,5 @@
 <h1>Network File Shares and Permissions</h1>
-This tutorial shows how to create a new security group in Active Directory. It will also highlight how to share files and assign permissions to users/groups who belong to the same network.
+This project shows how to create a new security group in Active Directory. It will also highlight how to share files and assign permissions to users/groups who belong to the same network.
 <br />
 
 <h2>Environments and Technologies Used</h2>
